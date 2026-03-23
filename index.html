@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Love Message ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.2em;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ff4d6d;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff1e4d;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1>Untuk Kamu</h1>
+    <p>
+        Aku mungkin bukan yang terbaik,<br>
+        heeyy liat! ya benarr sekarang udah malam dan ini adalah waktu istirahat dedee. selamat malammm, selamat beristirahat, lupakan kejadian yang mungkin sekiranya buat dede sedih saat ini, sekarang waktunya dedee mengistirahatkan tubuh dan pikiran kamur dedee dari hal hal duniawi. jangan lupa bersihkan ranjang dan siapkan posisi ternyaman untuk dede tidur, tolong jangan pernah lupa untuk berdoa ya? mau gimanapun, kita gatau apa yang akan terjadi besok, jadi dengan kita berdoa setidaknya kita sudah meminta perlindungan dari tuhan dan meminta pertolongan untuk bisa membangunkan kita besok di pagi hari yang indah, jangan pikirin hal buruk sebelum tidur ya supaya gak ikut kebawa dalam mimpi.
+asli deh, kalau dede pikirin suatu hal sebelum tidur, kadang hal itu kebawa sampe mimpi dan akhirnya kebangun sendiri, jangan lupa pakai selimut supaya gak kedinginan dan gak digigit nyamuk, good night love! jangan begadang ihh ga like aku tuu. btw btw ada apa aja hari inii? bad or good?? apapun itu tetap semangat intinyaaa jangan. maksain diri dede untuk memaksa, tetap jadi diri sendiri and love ur self ayo bilang makasih ke diri dede, apapun jalan nya ia sudah memberikan yang terbaik buat kamu walaupun ada hal yang ga syng suka di dunia inii, tapi coba untuk bersyukur karena tuhan udah memberi kamu kesempurnaan yang ga semua orang punya,  anyway kalo mau bobo doa dulu biar ga mimpi burukkk, jangann bandelll eh tapii gapapa sii aku gamau terlalu posesiff takut kamuu menjauh hehehehehe,i loveeeeeee youuuuuuu dedeee🤍🤍🤍🤍🤍💖
+    </p>
+  <div id="name">Syintya ❤️ Arill</div>
+  
+    <button onclick="playMusic()">Putar Musik 🎵</button>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="https://raw.githubusercontent.com/bjirlahzee/data/main/uploads/ae90e0.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+</audio>
+
+<script>
+    function playMusic() {
+        document.getElementById("bgMusic").play();
+    }
+</script>
+
+</body>
+</html>
